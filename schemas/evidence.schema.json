@@ -1,0 +1,37 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "ISMS-P LLM Wiki Evidence Requirement",
+  "type": "object",
+  "required": [
+    "evidence_id",
+    "control_id",
+    "control_name",
+    "title",
+    "evidence_type",
+    "collection_method",
+    "current_status"
+  ],
+  "properties": {
+    "evidence_id": { "type": "string" },
+    "control_id": { "type": "string" },
+    "control_name": { "type": "string" },
+    "title": { "type": "string" },
+    "evidence_type": { "type": "string" },
+    "collection_method": {
+      "type": "string",
+      "enum": ["manual_review", "manual_document_review", "manual_or_repo_review", "manual_or_system_export", "system_export"]
+    },
+    "owner_role": { "type": "string" },
+    "refresh_cycle": { "type": "string" },
+    "retention_period": { "type": "string" },
+    "source_system": { "type": "string" },
+    "current_status": { "type": "string" },
+    "automation_candidate": { "type": "boolean" },
+    "linked_assets": {
+      "type": "array",
+      "items": { "type": "object" }
+    },
+    "acceptance_criteria": { "type": "string" }
+  },
+  "additionalProperties": true
+}

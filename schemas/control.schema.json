@@ -1,0 +1,23 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "ISMS-P LLM Wiki Control",
+  "type": "object",
+  "required": ["control_id", "name", "part", "domain_id", "status"],
+  "properties": {
+    "control_id": { "type": "string" },
+    "name": { "type": "string" },
+    "part": { "type": "string" },
+    "domain_id": { "type": "string" },
+    "domain_name": { "type": "string" },
+    "status": {
+      "type": "string",
+      "enum": ["active", "reduced", "merged", "removed", "needs_review"]
+    },
+    "source_pages": {
+      "type": "array",
+      "items": { "type": "integer" }
+    },
+    "notes": { "type": "string" }
+  },
+  "additionalProperties": true
+}

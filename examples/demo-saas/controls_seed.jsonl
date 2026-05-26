@@ -1,0 +1,7 @@
+{"control_id":"DEMO-1.1.1","name":"Security ownership","part":"1","domain_id":"1.1","domain_name":"Governance","status":"active","notes":"Fictional governance control for demo use."}
+{"control_id":"DEMO-1.2.1","name":"Asset inventory","part":"1","domain_id":"1.2","domain_name":"Risk management","status":"active","notes":"Fictional asset inventory control for demo use."}
+{"control_id":"DEMO-2.5.1","name":"User account management","part":"2","domain_id":"2.5","domain_name":"Identity and access","status":"active","notes":"Fictional identity control for demo use."}
+{"control_id":"DEMO-2.7.1","name":"Encryption policy","part":"2","domain_id":"2.7","domain_name":"Cryptography","status":"reduced","notes":"Fictional encryption control for demo use."}
+{"control_id":"DEMO-2.9.4","name":"Audit log management","part":"2","domain_id":"2.9","domain_name":"Operations","status":"active","notes":"Fictional logging control for demo use."}
+{"control_id":"DEMO-3.4.1","name":"Personal data deletion","part":"3","domain_id":"3.4","domain_name":"Privacy lifecycle","status":"active","notes":"Fictional deletion control for demo use."}
+{"control_id":"DEMO-X.1","name":"Legacy control removed from small-scope review","part":"x","domain_id":"x.1","domain_name":"Legacy","status":"removed","notes":"Fictional removed control for demo use."}

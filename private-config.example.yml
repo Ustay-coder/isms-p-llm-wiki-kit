@@ -1,0 +1,13 @@
+# Example only. Copy to private-config.yml and keep the real file out of git.
+workspace: ./private/wiki
+source:
+  ocr_jsonl: ./private/source/ocr.jsonl
+  source_id: local-official-material
+evidence:
+  raw_store: restricted-document-store
+gap_static:
+  repo: ./private/target-repo
+redaction:
+  extra_deny:
+    - internal-domain.example
+    - cloud-project-id

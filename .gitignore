@@ -1,0 +1,27 @@
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.ruff_cache/
+.mypy_cache/
+.coverage
+dist/
+build/
+*.egg-info/
+.venv/
+venv/
+
+# Private workspaces and generated certification evidence.
+private/
+workspace/
+out/
+tmp/
+*.raw.json
+*.raw.jsonl
+*.tar.gz
+*.zip
+*.pdf
+
+# Local configuration may contain internal paths and source locations.
+private-config.yml
+*.local.yml
+*.local.json

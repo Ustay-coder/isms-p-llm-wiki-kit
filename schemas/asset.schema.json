@@ -1,0 +1,28 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "ISMS-P LLM Wiki Asset",
+  "type": "object",
+  "required": ["asset_id", "name", "risk", "control_ids"],
+  "properties": {
+    "asset_id": { "type": "string" },
+    "name": { "type": "string" },
+    "description": { "type": "string" },
+    "risk": {
+      "type": "string",
+      "enum": ["low", "medium", "high", "critical", "unknown"]
+    },
+    "data_categories": {
+      "type": "array",
+      "items": { "type": "string" }
+    },
+    "control_ids": {
+      "type": "array",
+      "items": { "type": "string" }
+    },
+    "source_refs": {
+      "type": "array",
+      "items": { "type": "string" }
+    }
+  },
+  "additionalProperties": true
+}

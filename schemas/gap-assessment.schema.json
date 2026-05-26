@@ -1,0 +1,46 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "ISMS-P LLM Wiki Gap Assessment",
+  "type": "object",
+  "required": [
+    "evidence_id",
+    "control_id",
+    "assessment_status",
+    "confidence",
+    "assessment_basis",
+    "matched_sources",
+    "missing_evidence",
+    "next_action"
+  ],
+  "properties": {
+    "evidence_id": { "type": "string" },
+    "control_id": { "type": "string" },
+    "assessment_status": {
+      "type": "string",
+      "enum": ["available", "partial", "missing", "not_applicable"]
+    },
+    "confidence": {
+      "type": "string",
+      "enum": ["low", "medium", "high"]
+    },
+    "assessment_basis": { "type": "string" },
+    "matched_sources": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": ["type", "path", "reason"],
+        "properties": {
+          "type": { "type": "string" },
+          "path": { "type": "string" },
+          "reason": { "type": "string" }
+        }
+      }
+    },
+    "missing_evidence": {
+      "type": "array",
+      "items": { "type": "string" }
+    },
+    "next_action": { "type": "string" }
+  },
+  "additionalProperties": true
+}
